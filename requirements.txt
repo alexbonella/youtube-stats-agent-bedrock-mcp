@@ -1,0 +1,7 @@
+boto3==1.37.38
+python-dotenv
+prompt-toolkit
+mcp[cli]==1.6.0
+pydantic
+google-api-python-client
+resend
